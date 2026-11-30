@@ -439,20 +439,15 @@
     "alt_title": "Toaru Majutsu no Index: Endymion no Kiseki",
     "year": 2013,
     "format": "MOVIE",
-    "notes": "UQW is JPN BD Encode+UTW-Mazui\nYURI is sergey+UTW-Mazui",
+    "notes": "Headpatter is UQW+UTW-Mazui. Use the no inserts track for the dub since the lyrics don't match",
     "comparison": "https://slow.pics/c/046k5ZMh",
     "best_releases": [
       {
-        "name": "UQW",
+        "name": "Headpatter (Dual Audio)",
         "status": ""
       }
     ],
-    "alt_releases": [
-      {
-        "name": "YURI (Dual Audio)",
-        "status": ""
-      }
-    ]
+    "alt_releases": []
   },
   {
     "title": "A Certain Scientific Railgun S",
@@ -10430,12 +10425,12 @@
     "alt_title": "DARKER THAN BLACK: Ryuusei no Gemini",
     "year": 2009,
     "format": "TV",
-    "notes": "UDF is Yousei-raws+BBS",
+    "notes": "Spartanoah is JPN BD Remux+UDF\nUDF is Yousei-raws+BBS",
     "comparison": "https://slow.pics/c/xqL0NNQX",
     "best_releases": [
       {
-        "name": "JPN BD+UDF",
-        "status": "unmuxed"
+        "name": "Spartanoah (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -24006,15 +24001,20 @@
     "alt_title": "Kill la Kill Tokubetsu-hen",
     "year": 2014,
     "format": "OVA",
-    "notes": "NOGRP is ITA BD Remux+Underwater",
-    "comparison": "",
+    "notes": "NOGRP is ITA BD Remux+Underwater\nHeadpatter is NanoAlchemist+CTR and AOmundson",
+    "comparison": "https://slow.pics/c/H5m36Wa2\nhttps://www.diffchecker.com/ePWGuAi1/",
     "best_releases": [
       {
         "name": "NOGRP (Dual Audio)",
         "status": ""
       }
     ],
-    "alt_releases": []
+    "alt_releases": [
+      {
+        "name": "Headpatter (Dual Audio)",
+        "status": "not_nyaa"
+      }
+    ]
   },
   {
     "title": "Kill Me Baby",
@@ -28698,6 +28698,21 @@
         "status": ""
       }
     ]
+  },
+  {
+    "title": "Megane na Kanojo",
+    "alt_title": "",
+    "year": 2010,
+    "format": "OVA",
+    "notes": "IK is Salender-Raws+Restyled UTW",
+    "comparison": "https://slow.pics/c/ce0N1dHe",
+    "best_releases": [
+      {
+        "name": "IK",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
   },
   {
     "title": "MEGANEBU!",
@@ -39598,7 +39613,7 @@
     "best_releases": [
       {
         "name": "Headpatter (Dual Audio)",
-        "status": "not_nyaa"
+        "status": ""
       }
     ],
     "alt_releases": []
@@ -54504,7 +54519,7 @@
     "best_releases": [
       {
         "name": "Headpatter",
-        "status": "not_nyaa"
+        "status": ""
       }
     ],
     "alt_releases": []
