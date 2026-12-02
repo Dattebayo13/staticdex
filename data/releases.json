@@ -7836,15 +7836,20 @@
     "alt_title": "Yofukashi no Uta Season 2",
     "year": 2025,
     "format": "TV",
-    "notes": "YURASUKA is Delowpassed JPN BD Encode+Commie with one (1) typo fixed",
-    "comparison": "https://slow.pics/c/bBtDBwGR\nhttps://slow.pics/c/23MfL370\nhttps://www.diffchecker.com/sJGv0vrg/",
+    "notes": "Sylvar is GER BD Encode+Restyled Commie with typos fixed\nYURASUKA is Delowpassed JPN BD Encode+Commie with one (1) typo fixed",
+    "comparison": "https://slow.pics/c/xLmcSQ4W\nhttps://www.diffchecker.com/sJGv0vrg/",
     "best_releases": [
+      {
+        "name": "Sylvar (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
       {
         "name": "YURASUKA (Dual Audio)",
         "status": ""
       }
-    ],
-    "alt_releases": []
+    ]
   },
   {
     "title": "Campfire Cooking in Another World with my Absurd Skill",
@@ -9446,6 +9451,26 @@
     "alt_releases": [
       {
         "name": "StarLight",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Clevatess Season 2",
+    "alt_title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+    "year": 2026,
+    "format": "TV",
+    "notes": "AnoZu is CR Majin/8Mbps WEB-DL with restyled latest subs\nThe JPN BD has way better compression than CR but has a chroma shift and a strong lowpass (on the ED at least)",
+    "comparison": "https://slow.pics/c/bjkDMY36",
+    "best_releases": [
+      {
+        "name": "JPN BD+AnoZu",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "AnoZu (Dual Audio)",
         "status": ""
       }
     ]
@@ -20297,15 +20322,15 @@
     "alt_title": "Aishiteru Game wo Owarasetai",
     "year": 2026,
     "format": "TV",
-    "notes": "BlackRose is CR WEBRip+Restyled Unfucked (CR with TS adapted from the German track with some minor edits) with various minor fixes",
-    "comparison": "https://slow.pics/c/rm0uyDnF",
-    "best_releases": [],
-    "alt_releases": [
+    "notes": "YURASUKA is JPN BD Encode+BlackRose (Restyled Unfucked (CR with TS adapted from the German track with some minor edits) with various minor fixes)",
+    "comparison": "https://slow.pics/c/vnLawRo9",
+    "best_releases": [
       {
-        "name": "BlackRose (Dual Audio)",
+        "name": "YURASUKA (Dual Audio)",
         "status": ""
       }
-    ]
+    ],
+    "alt_releases": []
   },
   {
     "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
