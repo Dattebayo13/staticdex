@@ -8630,6 +8630,26 @@
     "alt_releases": []
   },
   {
+    "title": "ChaO",
+    "alt_title": "",
+    "year": 2025,
+    "format": "MOVIE",
+    "notes": "Mira is JPN BD Encode+Restyled iT",
+    "comparison": "https://slow.pics/c/Tet8bzjy",
+    "best_releases": [
+      {
+        "name": "ITA BD+Mira",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Mira",
+        "status": ""
+      }
+    ]
+  },
+  {
     "title": "Chaos Dragon",
     "alt_title": "Chaos Dragon: Sekiryuu Sen'eki",
     "year": 2015,
@@ -12228,18 +12248,18 @@
     "alt_title": "Jashin-chan Dropkick X",
     "year": 2022,
     "format": "TV",
-    "notes": "SubsPlease is a CR WEB-DL\nEverything benefits from MPV Deband",
-    "comparison": "https://slow.pics/c/1roL56ZE",
+    "notes": "Moxie is JPN BD Remux+Restyled CR with styled OP/ED\nSubsPlease is a CR 8Mbps WEB-DL with restyled subs\nBoth releases have broken typesetting\nEverything benefits from MPV Deband",
+    "comparison": "https://slow.pics/c/1roL56ZE\nhttps://slow.pics/c/9BBlHeHc",
     "best_releases": [
       {
-        "name": "JPN BD+CR",
-        "status": "unmuxed"
+        "name": "Moxie",
+        "status": "broken"
       }
     ],
     "alt_releases": [
       {
         "name": "SubsPlease",
-        "status": ""
+        "status": "broken"
       }
     ]
   },
@@ -16659,7 +16679,7 @@
     "alt_title": "",
     "year": 2018,
     "format": "TV",
-    "notes": "Hinna is JPN BD Remux+Restyled Chyuu and Glue\npyroneko is JPN BD Encode+Modified CR (Edited, Timed, TSed, Song TL)\nPookie is pyroneko with dub\nUQW would be a better alt, the existing mux has no fonts",
+    "notes": "Hinna is JPN BD Remux+Restyled Chyuu and pyroneko\nHeadpatter is UQW+pyroneko\npyroneko subs are Modified CR (Edited, Timed, TSed, Song TL)",
     "comparison": "https://slow.pics/c/dCgEX5Qg\nhttps://www.diffchecker.com/nS94zdWs",
     "best_releases": [
       {
@@ -16669,11 +16689,7 @@
     ],
     "alt_releases": [
       {
-        "name": "Pookie (Dual Audio)",
-        "status": ""
-      },
-      {
-        "name": "pyroneko",
+        "name": "Headpatter (Dual Audio)",
         "status": ""
       }
     ]
@@ -16698,7 +16714,7 @@
     "alt_title": "Golden Kamuy 2nd Season",
     "year": 2018,
     "format": "TV",
-    "notes": "-ZR- is JPN BD Remux+Glue (Outdated WEB subs)\npyroneko is JPN BD Encode+Modified CR (Edited, Timed, TSed, Song TL)\nPookie is pyroneko with dub\nUQW would be a better alt, the existing mux has no fonts",
+    "notes": "-ZR- is JPN BD Remux+Glue (Outdated WEB subs)\nHeadpatter is UQW+pyroneko with missing glyph fixed\npyroneko subs are modified CR (Edited, Timed, TSed, Song TL)",
     "comparison": "https://slow.pics/c/tYOWz14J\nhttps://www.diffchecker.com/NK1O4P92/",
     "best_releases": [
       {
@@ -16708,11 +16724,7 @@
     ],
     "alt_releases": [
       {
-        "name": "Pookie (Dual Audio)",
-        "status": ""
-      },
-      {
-        "name": "pyroneko",
+        "name": "Headpatter (Dual Audio)",
         "status": ""
       }
     ]
@@ -19805,20 +19817,15 @@
     "alt_title": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω",
     "year": 2021,
     "format": "TV",
-    "notes": "KMN5 is Double Summon CR WEB-DL+Asakura (WEB) with fixes and a no honorifics option\nUses a bad CR rip, episodes 2 and 5 have a stutter and every episode is missing the first second\nAsakura has since done a BD release with sub improvements\nThe JPN BD has terrible quality (strong lowpass and banding) and has the same censorship as airing. Some episodes also have the same epilepsy filtering, as well as BD changes not available on other sources (Episode 8 for example). The USA and GER BDs both use the uncensored double summon version, their quality is just worse than CR",
+    "notes": "Headpatter is Double Summon CR 8Mbps WEB-DL+Asakura (BD) and PGS\nThe JPN BD has terrible quality (strong lowpass and banding) and has the same censorship as airing. Some episodes also have the same epilepsy filtering, as well as BD changes not available on other sources (Episode 8 for example). The USA and GER BDs both use the uncensored double summon version, their quality is just worse than CR",
     "comparison": "https://slow.pics/c/0YeDtiGc\nhttps://slow.pics/c/N98UnWOP",
     "best_releases": [
       {
-        "name": "Double Summon CR+Asakura (BD)",
-        "status": "unmuxed"
+        "name": "Headpatter (Dual Audio)",
+        "status": ""
       }
     ],
-    "alt_releases": [
-      {
-        "name": "KMN5",
-        "status": "broken"
-      }
-    ]
+    "alt_releases": []
   },
   {
     "title": "Howl‘s Moving Castle",
@@ -24037,7 +24044,7 @@
     "alt_releases": [
       {
         "name": "Headpatter (Dual Audio)",
-        "status": "not_nyaa"
+        "status": ""
       }
     ]
   },
@@ -33531,7 +33538,7 @@
     "alt_releases": [
       {
         "name": "Datte13 (Dual Audio)",
-        "status": ""
+        "status": "not_nyaa"
       }
     ]
   },
@@ -33551,7 +33558,7 @@
     "alt_releases": [
       {
         "name": "Datte13 (Dual Audio)",
-        "status": ""
+        "status": "not_nyaa"
       }
     ]
   },
@@ -51057,17 +51064,17 @@
     "alt_title": "trapezium",
     "year": 2024,
     "format": "MOVIE",
-    "notes": "Stye is JPN BD Remux+MALD\nMALD is CR WEB-DL+Restyled CR",
-    "comparison": "https://slow.pics/c/G8GvAjGt",
+    "notes": "Mira is JPN BD Encode+Restyled CR",
+    "comparison": "https://slow.pics/c/RF8JWjWo\nhttps://slow.pics/c/G8GvAjGt",
     "best_releases": [
       {
-        "name": "Stye",
+        "name": "Mira",
         "status": ""
       }
     ],
     "alt_releases": [
       {
-        "name": "MALD",
+        "name": "Mira",
         "status": ""
       }
     ]
@@ -51116,20 +51123,15 @@
     "alt_title": "",
     "year": 2015,
     "format": "OVA",
-    "notes": "GHOST is USA BD Encode+PGS\nThe Firime TL is ESL",
-    "comparison": "https://slow.pics/c/3efUe6ey\nhttps://www.diffchecker.com/gevd1Ohu/",
+    "notes": "Headpatter is =^ _ ^=+OCR'd PGS with typesetting and Chyuu OP/ED, and stock PGS",
+    "comparison": "https://slow.pics/c/3efUe6ey\nhttps://www.diffchecker.com/u6YV8sxx/\nhttps://www.diffchecker.com/gevd1Ohu/",
     "best_releases": [
       {
-        "name": "=^ _ ^=+PGS",
-        "status": "unmuxed"
-      }
-    ],
-    "alt_releases": [
-      {
-        "name": "GHOST",
+        "name": "Headpatter",
         "status": "not_nyaa"
       }
-    ]
+    ],
+    "alt_releases": []
   },
   {
     "title": "Trigun",
@@ -54935,7 +54937,7 @@
     "alt_releases": [
       {
         "name": "Headpatter",
-        "status": "not_nyaa"
+        "status": ""
       }
     ]
   },
