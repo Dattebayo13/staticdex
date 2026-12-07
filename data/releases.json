@@ -6936,11 +6936,11 @@
     "alt_title": "Hazure Skill «Kinomi Master»: Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken Nitsuite",
     "year": 2025,
     "format": "TV",
-    "notes": "SubsPlease is a CR WEB-DL\nThe JPN BD is very bad, it has a strong lowpass and a layer of extremely starved grain on top, making it lose to CR in almost every scene",
-    "comparison": "https://slow.pics/c/fo0vVcBT",
+    "notes": "AnoZu is CR 8Mbps WEB-DL with restyled subs\nThe JPN BD is very bad, it has a strong lowpass and a layer of extremely starved grain on top, making it lose to CR in almost every scene",
+    "comparison": "https://slow.pics/c/fo0vVcBT\nhttps://slow.pics/c/jAyIrIfm",
     "best_releases": [
       {
-        "name": "SubsPlease",
+        "name": "AnoZu (Dual Audio)",
         "status": ""
       }
     ],
@@ -10912,15 +10912,11 @@
     "alt_title": "Mikadono Sanshimai wa Angai, Choroi.",
     "year": 2025,
     "format": "TV",
-    "notes": "Erai-raws and Dooky are a CR WEB-DLs\nThe JPN BD is lowpassed with significant chroma blurring in most scenes and negligible compression benefits aside from the OP",
-    "comparison": "https://slow.pics/c/luBNNc7r",
+    "notes": "AnoZu is CR 8Mbps WEB-DL with restyled subs\nThe JPN BD is lowpassed with significant chroma blurring in most scenes and negligible compression benefits aside from the OP",
+    "comparison": "https://slow.pics/c/luBNNc7r\nhttps://slow.pics/c/vRfHmIxF",
     "best_releases": [
       {
-        "name": "Dooky (Dual Audio)",
-        "status": ""
-      },
-      {
-        "name": "Erai-raws",
+        "name": "AnoZu (Dual Audio)",
         "status": ""
       }
     ],
@@ -15159,6 +15155,21 @@
     "best_releases": [
       {
         "name": "Beatrice",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
+    "title": "Gals Can't Be Kind to Otaku!?",
+    "alt_title": "Otaku ni Yasashii Gal wa Inai!?",
+    "year": 2026,
+    "format": "TV",
+    "notes": "YURASUKA is JPN BD Encode+Restyled Unfucked (CR with TS taken from foreign languages, with some minor edits)",
+    "comparison": "https://slow.pics/c/YHxsjXTt",
+    "best_releases": [
+      {
+        "name": "YURASUKA",
         "status": ""
       }
     ],
@@ -38240,6 +38251,26 @@
     ]
   },
   {
+    "title": "Ranma1/2 (2024) Season 2",
+    "alt_title": "Ranma 1/2 (2024) 2nd Season",
+    "year": 2025,
+    "format": "TV",
+    "notes": "yolerejiju is JPN BD Remux+NF with BakeSubs-YnA TS adapted to English\nVARYG is a NF WEB-DL\njsum would be a better alt",
+    "comparison": "https://slow.pics/c/kgW64v97\nhttps://slow.pics/c/AfkDmFXU",
+    "best_releases": [
+      {
+        "name": "yolerejiju (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "VARYG (Dual Audio)",
+        "status": ""
+      }
+    ]
+  },
+  {
     "title": "Rascal Does Not Dream of Bunny Girl Senpai",
     "alt_title": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
     "year": 2018,
@@ -47742,12 +47773,12 @@
     "alt_title": "Arslan Senki (TV)",
     "year": 2015,
     "format": "TV",
-    "notes": "WBDP is Snow-Raws+PGS\nThe GER BD is the only source that doesn't have extreme banding without relying on spamming grain everywhere like the JPN BD. It's not perfect and still has noticeable banding especially in motion, but it offers a much cleaner image with more detail than the JPN BD (which does have the same banding, just covered by grain so it's less noticeable). Every other BD is completely unwatchable\nDragon-Releases is Kaitou for E1-4, restyled Techmod (OCR'd PGS) with added TS for the rest. Kaitou OP/ED used for cour 1, their own for cour 2. Can be found at https://nyaa.si/view/1826265#com-6\nUQW would be a better alt",
+    "notes": "Mehul is GER BD Remux+Dragon-Releases with some typos fixed, and PGS\nWBDP is Snow-Raws+PGS\nThe GER BD is the only source that doesn't have extreme banding without relying on spamming grain everywhere like the JPN BD. It's not perfect and still has noticeable banding especially in motion, but it offers a much cleaner image with more detail than the JPN BD (which does have the same banding, just covered by grain so it's less noticeable). Every other BD is completely unwatchable\nDragon-Releases subs are Kaitou for E1-4, restyled Techmod (OCR'd PGS) with added TS for the rest. Kaitou OP/ED used for cour 1, their own for cour 2\nUQW would be a better alt",
     "comparison": "https://slow.pics/c/nNsCwXcI\nhttps://www.diffchecker.com/aXMPF1op/\nhttps://www.diffchecker.com/ETwRbmaU/",
     "best_releases": [
       {
-        "name": "GER BD+Dragon-Releases",
-        "status": "unmuxed"
+        "name": "Mehul (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
