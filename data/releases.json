@@ -3312,12 +3312,12 @@
     "alt_title": "Soukou Kihei Votoms: The Last Red Shoulder",
     "year": 1985,
     "format": "OVA",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (Official with G_P OP/ED KFX)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (Official with G_P OP/ED KFX)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/QaDsBYzt",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -3332,12 +3332,12 @@
     "alt_title": "Soukou Kihei Votoms: Big Battle",
     "year": 1986,
     "format": "OVA",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (Official with G_P OP/ED KFX)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (Official with G_P OP/ED KFX)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/aMZUR11R",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -3352,12 +3352,12 @@
     "alt_title": "Soukou Kihei Votoms: Red Shoulder Document - Yabou no Roots",
     "year": 1988,
     "format": "OVA",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (Official with G_P OP/ED KFX)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (Official with G_P OP/ED KFX)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/tvVolw3R",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -3427,12 +3427,12 @@
     "alt_title": "Armored Trooper Votoms: Pailsen Files",
     "year": 2009,
     "format": "MOVIE",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (Shinsen-Subs)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (Shinsen-Subs)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/63DhexDA",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -3467,12 +3467,12 @@
     "alt_title": "Soukou Kihei Votoms: Koei Futatabi",
     "year": 2011,
     "format": "OVA",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (gg)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (gg)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/LmMR9w9z",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -3487,12 +3487,12 @@
     "alt_title": "Soukou Kihei Votoms: Case; IRVINE",
     "year": 2010,
     "format": "OVA",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (gg)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (gg)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/Bkwc7qbJ",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -3507,12 +3507,12 @@
     "alt_title": "Votoms Finder",
     "year": 2010,
     "format": "OVA",
-    "notes": "Headpatter is jsum+Restyled and stock hchcsen (gg)",
+    "notes": "Headpatter is JPN BD Remux+Restyled and stock hchcsen (gg)\nHeadpatter is also jsum with the same subs",
     "comparison": "https://slow.pics/c/60jRhCF3",
     "best_releases": [
       {
-        "name": "JPN BD+Headpatter",
-        "status": "unmuxed"
+        "name": "Headpatter",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -25735,6 +25735,26 @@
       {
         "name": "Erai-raws",
         "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Legend of the Galactic Heroes: Die Neue These - Intrigue",
+    "alt_title": "Ginga Eiyuu Densetsu: Die Neue These - Sakubou",
+    "year": 2022,
+    "format": "ONA",
+    "notes": "-ZR- is JPN BD Remux+SubsPlease\nSubsPlease is CR 8Mbps WEB-DL with restyled subs\nBoth missing layoutres and a few sub changes",
+    "comparison": "https://slow.pics/c/Qos7M8Wc\nhttps://slow.pics/c/nkV8tw5z",
+    "best_releases": [
+      {
+        "name": "-ZR-",
+        "status": "broken"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "SubsPlease",
+        "status": "broken"
       }
     ]
   },
