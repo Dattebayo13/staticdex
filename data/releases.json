@@ -2920,20 +2920,15 @@
     "alt_title": "",
     "year": 2016,
     "format": "SPECIAL",
-    "notes": "Cait-Sidhe is Kawaiika-Raws+own subs (SallySubs/Vivid/Doremi base)",
-    "comparison": "https://slow.pics/c/3CpzjqzD",
+    "notes": "Mehul is JPN BD Encode+Cait-Sidhe (Fansub based on SallySubs/Vivid/Doremi) with typos fixed",
+    "comparison": "https://slow.pics/c/IW6TI5Yv\nhttps://slow.pics/c/3CpzjqzD",
     "best_releases": [
       {
-        "name": "JPN BD+?",
-        "status": "unmuxed"
-      }
-    ],
-    "alt_releases": [
-      {
-        "name": "Cait-Sidhe",
+        "name": "Mehul (Dual Audio)",
         "status": ""
       }
-    ]
+    ],
+    "alt_releases": []
   },
   {
     "title": "ARIA The BENEDIZIONE",
@@ -17954,40 +17949,38 @@
     "alt_title": "Hakumei to Mikochi",
     "year": 2018,
     "format": "TV",
-    "notes": "MegaMTBB is JPN BD Encode+MTBB\nMehul is Kawaiika-Raws+MTBB and PGS\nMTBB is a fansub based on Wakanim, detailed info can be found on the gist",
+    "notes": "MegaMTBB is JPN BD Encode+MTBB\nMehul is MegaMTBB with dub and PGS\nMTBB is a fansub based on Wakanim, detailed info can be found on the gist",
     "comparison": "https://slow.pics/c/X3WkoieS\nhttps://slow.pics/c/4ndHbfFO\nhttps://gist.githubusercontent.com/motbob/88b577fbd6dd1f02437c016b34e5cd43/raw/ef25949cb63d6fcf5ecc7e2d94e4737d72c5d328/HtM_MTBB_postmortem.txt",
     "best_releases": [
       {
         "name": "MegaMTBB",
         "status": ""
-      }
-    ],
-    "alt_releases": [
+      },
       {
         "name": "Mehul (Dual Audio)",
         "status": ""
       }
-    ]
+    ],
+    "alt_releases": []
   },
   {
     "title": "Hakumei and Mikochi: A Screw and a Bed / The Fireside and Gambling",
     "alt_title": "Hakumei to Mikochi: Neji to Bed to Irori to Bakuchi",
     "year": 2018,
     "format": "OVA",
-    "notes": "MegaMTBB is JPN BD Encode+MTBB\nMehul is Kawaiika-Raws+MTBB and PGS, ED signs were modified since this release don't use creditless video",
+    "notes": "MegaMTBB is JPN BD Encode+MTBB\nMehul is MegaMTBB with dub and PGS",
     "comparison": "",
     "best_releases": [
       {
         "name": "MegaMTBB",
         "status": ""
-      }
-    ],
-    "alt_releases": [
+      },
       {
         "name": "Mehul (Dual Audio)",
         "status": ""
       }
-    ]
+    ],
+    "alt_releases": []
   },
   {
     "title": "Hamatora",
@@ -30394,6 +30387,26 @@
     ]
   },
   {
+    "title": "Shin Kidou Senki Gundam Wing: Frozen Teardrop Picture Drama - Tsuginaru Tatakai",
+    "alt_title": "",
+    "year": 2014,
+    "format": "SPECIAL",
+    "notes": "hchcsen is JPN BD Remux+Restyled Saizen\nHeadpatter is jsum+hchcsen with some fixed sign bleeds and missing font added",
+    "comparison": "",
+    "best_releases": [
+      {
+        "name": "hchcsen",
+        "status": "broken"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Headpatter",
+        "status": "not_nyaa"
+      }
+    ]
+  },
+  {
     "title": "Gundam Build Fighters Try",
     "alt_title": "",
     "year": 2014,
@@ -35113,17 +35126,17 @@
     "alt_title": "Chi. Chikyuu no Undou ni Tsuite",
     "year": 2024,
     "format": "TV",
-    "notes": "rindar1 is JPN BD Remux+KawaSubs\nKawaSubs is NF WEB-DL retimed and restyled with TS and OP/ED KFX\nMPV Deband helps everything",
-    "comparison": "https://slow.pics/c/muTC8jJE",
+    "notes": "FLE is JPN BD Encode+NF retimed, restyled, typeset, with minor edits and OP/ED KFX\nWOR is JPN BD Encode+KawaSubs (NF retimed and restyled with TS and OP/ED KFX)",
+    "comparison": "https://slow.pics/c/cKhzXZsT",
     "best_releases": [
       {
-        "name": "rindar1",
+        "name": "FLE",
         "status": ""
       }
     ],
     "alt_releases": [
       {
-        "name": "KawaSubs",
+        "name": "WOR",
         "status": ""
       }
     ]
@@ -43066,7 +43079,7 @@
     "alt_title": "Hibike! Euphonium 2 Specials",
     "year": 2017,
     "format": "SPECIAL",
-    "notes": "Arid is sergey_krs+ToishY",
+    "notes": "Arid is smol+Modified ToishY (Restyled, fixed typos and typesetting, minor edits)",
     "comparison": "",
     "best_releases": [
       {
@@ -43220,6 +43233,30 @@
       {
         "name": "ZetaRebel",
         "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Sparks of Tomorrow",
+    "alt_title": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+    "year": 2026,
+    "format": "TV",
+    "notes": "CrappySubs is NF WEB-DL+Retimed and typeset NF\nToonsHub is NF WEB-DL with 2 frame gap removed\nThe JPN BD is a gigantamax upgrade over NF, jsum would be a much better alt\n*CrappySubs only did the first 10 episodes so simply use ToonsHub for the rest",
+    "comparison": "https://slow.pics/c/j3ntVsba",
+    "best_releases": [
+      {
+        "name": "JPN BD+CrappySubs/ToonsHub*",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "CrappySubs (Dual Audio)",
+        "status": "incomplete"
+      },
+      {
+        "name": "ToonsHub (Dual Audio)",
+        "status": "incomplete"
       }
     ]
   },
@@ -51591,6 +51628,21 @@
     "best_releases": [
       {
         "name": "YURASUKA (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
+    "title": "Twilight of the Dark Master",
+    "alt_title": "Shihaisha no Tasogare: TWILIGHT OF THE DARK MASTER",
+    "year": 1998,
+    "format": "OVA",
+    "notes": "Headpatter is AMZN WEB-DL+OCR'd R1, VobSubs, and sxales\nAMZN uses a new HD scan that mogs previous sources, it's starved though so you'll want to use mpv deband",
+    "comparison": "https://slow.pics/c/Bv8fU5l0",
+    "best_releases": [
+      {
+        "name": "Headpatter (Dual Audio)",
         "status": ""
       }
     ],
