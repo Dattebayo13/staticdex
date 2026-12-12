@@ -9475,12 +9475,12 @@
     "alt_title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
     "year": 2026,
     "format": "TV",
-    "notes": "AnoZu is CR Majin/8Mbps WEB-DL with restyled latest subs\nThe JPN BD has way better compression than CR but has a chroma shift and a strong lowpass (on the ED at least)",
-    "comparison": "https://slow.pics/c/bjkDMY36",
+    "notes": "NTRX is JPN BD Remux+Retimed CR with improved TS\nAnoZu is CR Majin/8Mbps WEB-DL with restyled latest subs\nThe JPN BD has way better compression than CR but has a chroma shift and a strong lowpass (on the ED at least)\nH-Enc would be a better alt",
+    "comparison": "https://slow.pics/c/qo0Ma3Rl",
     "best_releases": [
       {
-        "name": "JPN BD+AnoZu",
-        "status": "unmuxed"
+        "name": "NTRX (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -33834,6 +33834,26 @@
     ]
   },
   {
+    "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+    "alt_title": "Nippon Sangoku",
+    "year": 2026,
+    "format": "ONA",
+    "notes": "Mira is Delowpassed JPN BD Encode+AMZN",
+    "comparison": "https://slow.pics/c/g5UVidde",
+    "best_releases": [
+      {
+        "name": "Mira",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Mira",
+        "status": ""
+      }
+    ]
+  },
+  {
     "title": "Nisekoi",
     "alt_title": "",
     "year": 2014,
@@ -36089,6 +36109,26 @@
     "alt_releases": [
       {
         "name": "deanzel (Dual Audio)",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Peach Boy Riverside",
+    "alt_title": "",
+    "year": 2021,
+    "format": "TV",
+    "notes": "-ZR- is JPN BD Remux+Almighty\nAlmighty is JPN BD Encode+CR with next episode titles adjusted to match BD order\nThe show was originally aired out of order, both of these releases use the chronological BD order. Use DVD order on media servers for correct metadata\nVCB-Studio would be a better alt",
+    "comparison": "https://slow.pics/c/evEpPnmY",
+    "best_releases": [
+      {
+        "name": "-ZR-",
+        "status": "not_nyaa"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Almighty",
         "status": ""
       }
     ]
@@ -39462,7 +39502,7 @@
     "title": "Riddle Story of Devil Special",
     "alt_title": "Akuma no Riddle Special",
     "year": 2014,
-    "format": "SPECIAL",
+    "format": "OVA",
     "notes": "WBDP is JPN BD Encode+\"Fixed up\" Shirσ\nStore should be watched with MPV deband",
     "comparison": "",
     "best_releases": [
@@ -43500,11 +43540,11 @@
     "alt_title": "SPY×FAMILY CODE: White",
     "year": 2023,
     "format": "MOVIE",
-    "notes": "BlackRose is JPN BD Encode with GER BD Chroma+Modified DemiHuman (OCR'd USA BD PGS), and CR",
-    "comparison": "https://slow.pics/c/j9EREgMy\nhttps://slow.pics/c/xLo6UV23",
+    "notes": "YURASUKA is JPN BD Encode with deshifted GER BD Chroma+BlackRose (Modified DemiHuman (OCR'd USA BD PGS), and CR)",
+    "comparison": "https://slow.pics/c/qLau1y0n",
     "best_releases": [
       {
-        "name": "BlackRose (Dual Audio)",
+        "name": "YURASUKA (Dual Audio)",
         "status": ""
       }
     ],
@@ -46055,6 +46095,21 @@
     ]
   },
   {
+    "title": "The Angel Next Door Spoils Me Rotten2",
+    "alt_title": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2nd Season",
+    "year": 2026,
+    "format": "TV",
+    "notes": "YURASUKA is JPN BD Encode+AnoZu (Restyled CR)",
+    "comparison": "https://slow.pics/c/CQmPQHeR",
+    "best_releases": [
+      {
+        "name": "YURASUKA (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
     "title": "The Anthem of the Heart",
     "alt_title": "Kokoro ga Sakebitagatterun da.",
     "year": 2015,
@@ -46565,6 +46620,21 @@
       },
       {
         "name": "MTBB",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
+    "title": "The Dangers in My Heart: The Movie",
+    "alt_title": "Boku no Kokoro no Yabai Yatsu Movie",
+    "year": 2026,
+    "format": "MOVIE",
+    "notes": "YURASUKA is JPN BD Encode+SubsPlus+ (HIDI with automated improvements)",
+    "comparison": "https://slow.pics/c/NjNX362O",
+    "best_releases": [
+      {
+        "name": "YURASUKA (Dual Audio)",
         "status": ""
       }
     ],
