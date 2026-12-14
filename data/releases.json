@@ -7007,6 +7007,21 @@
     "alt_releases": []
   },
   {
+    "title": "Botan Kamiina Fully Blossoms When Drunk",
+    "alt_title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+    "year": 2026,
+    "format": "TV",
+    "notes": "sgt is CR WEBRip+Fansub based on CR\nThe JPN BD is a nice upgrade over CR, particularly in busier scenes, and it has some BD changes too. It needs filtering though, rawdogged it still loses to sgt\nSnarky comment about claude remuxes",
+    "comparison": "https://slow.pics/c/9jJsJxSL\nhttps://www.diffchecker.com/fLQoPHke/",
+    "best_releases": [
+      {
+        "name": "sgt",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
     "title": "Bottom-Tier Character Tomozaki",
     "alt_title": "Jaku-Chara Tomozaki-kun",
     "year": 2021,
@@ -9475,7 +9490,7 @@
     "alt_title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
     "year": 2026,
     "format": "TV",
-    "notes": "NTRX is JPN BD Remux+Retimed CR with improved TS\nAnoZu is CR Majin/8Mbps WEB-DL with restyled latest subs\nThe JPN BD has way better compression than CR but has a chroma shift and a strong lowpass (on the ED at least)\nH-Enc would be a better alt",
+    "notes": "NTRX is JPN BD Remux+Retimed CR with improved TS\nHeadpatter is H-Enc+NTRX\nThe JPN BD has way better compression than CR but has a chroma shift and a strong lowpass (on the ED at least)",
     "comparison": "https://slow.pics/c/qo0Ma3Rl",
     "best_releases": [
       {
@@ -9485,7 +9500,7 @@
     ],
     "alt_releases": [
       {
-        "name": "AnoZu (Dual Audio)",
+        "name": "Headpatter (Dual Audio)",
         "status": ""
       }
     ]
@@ -11732,6 +11747,21 @@
     "alt_releases": [
       {
         "name": "o7",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Dog Days Season 3",
+    "alt_title": "Dog Days''",
+    "year": 2015,
+    "format": "TV",
+    "notes": "FFF is JPN BD Encode+FBI (Not that one)\nThe encode is by no means good, but the store is simply unwatchable",
+    "comparison": "https://slow.pics/c/NLuG7GD2",
+    "best_releases": [],
+    "alt_releases": [
+      {
+        "name": "FFF",
         "status": ""
       }
     ]
@@ -16134,6 +16164,26 @@
       }
     ],
     "alt_releases": []
+  },
+  {
+    "title": "Gintama the Movie 2026: Yoshiwara in Flames",
+    "alt_title": "Shin Gintama Movie: Yoshiwara Daienjou",
+    "year": 2026,
+    "format": "MOVIE",
+    "notes": "ToonsHub is NF 5Mbps WEB-DL with 2 frame gap removed\nThe JPN BD is massively better than web sources, jsum would be a much better alt",
+    "comparison": "https://slow.pics/c/hAfJ16KK",
+    "best_releases": [
+      {
+        "name": "JPN BD+ToonsHub",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "ToonsHub (Dual Audio)",
+        "status": ""
+      }
+    ]
   },
   {
     "title": "Girlfriend, Girlfriend",
@@ -25671,15 +25721,20 @@
     "alt_title": "Ginga Eiyuu Densetsu Gaiden: Senoku no Hoshi, Senoku no Hikari",
     "year": 1998,
     "format": "OVA",
-    "notes": "Yurasyk is BD Encode+Central Anime (External)",
-    "comparison": "https://www.diffchecker.com/tSCD0LvJ/",
+    "notes": "Yurasyk is JPN BD Encode+External Central Anime",
+    "comparison": "https://slow.pics/c/vspXN6Ds\nhttps://www.diffchecker.com/tSCD0LvJ/",
     "best_releases": [
+      {
+        "name": "Yurasyk+HIDI",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
       {
         "name": "Yurasyk",
         "status": ""
       }
-    ],
-    "alt_releases": []
+    ]
   },
   {
     "title": "Legend of the Galactic Heroes: Die Neue These",
@@ -37484,6 +37539,101 @@
     ]
   },
   {
+    "title": "Project A-ko",
+    "alt_title": "Project A-Ko",
+    "year": 1986,
+    "format": "MOVIE",
+    "notes": "ZooeyDes is 4K USA BD Remux+OCR'd and stock (Yellow) PGS\nMrManager is USA BD Remux+(Yellow) PGS\nBoth releases use the original widescreen crop",
+    "comparison": "https://slow.pics/c/v6gv188O\nhttps://slow.pics/c/jK6Lv8AI",
+    "best_releases": [
+      {
+        "name": "ZooeyDes (Dual Audio)",
+        "status": "not_nyaa"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "MrManager (Dual Audio)",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Project A-Ko 2: The Plot of the Daitokuji Financial Group",
+    "alt_title": "PROJECT A-KO 2: Daitokuji Zaibatsu no Inbou",
+    "year": 1987,
+    "format": "OVA",
+    "notes": "MrManager is 2022 USA BD Remux+(Yellow) PGS\nKitsune is 2022 USA BD Encode+OCR'd PGS",
+    "comparison": "https://slow.pics/c/Ejd5uLya",
+    "best_releases": [
+      {
+        "name": "MrManager (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Kitsune (Dual Audio)",
+        "status": "not_nyaa"
+      }
+    ]
+  },
+  {
+    "title": "Project A-Ko 3: Cinderella Rhapsody",
+    "alt_title": "",
+    "year": 1988,
+    "format": "OVA",
+    "notes": "MrManager is 2022 USA BD Remux+(Yellow) PGS\nNOGRP is 2022 USA BD Encode+OCR'd PGS",
+    "comparison": "https://slow.pics/c/jZvdDSnF",
+    "best_releases": [
+      {
+        "name": "MrManager (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "NOGRP (Dual Audio)",
+        "status": "not_nyaa"
+      }
+    ]
+  },
+  {
+    "title": "Project A-Ko: FINAL",
+    "alt_title": "",
+    "year": 1989,
+    "format": "OVA",
+    "notes": "MrManager is 2022 USA BD Remux+(Yellow) PGS\nNOGRP is 2022 USA BD Encode+OCR'd PGS",
+    "comparison": "https://slow.pics/c/Cd6temQk",
+    "best_releases": [
+      {
+        "name": "MrManager (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "NOGRP (Dual Audio)",
+        "status": "not_nyaa"
+      }
+    ]
+  },
+  {
+    "title": "Project A-ko: Uncivil Wars",
+    "alt_title": "A-Ko The VS",
+    "year": 1990,
+    "format": "OVA",
+    "notes": "Xanth is R2J DVD Encode+Modified Tsundere\nEverything is simply abysmal",
+    "comparison": "https://slow.pics/c/wcMYNnpI",
+    "best_releases": [],
+    "alt_releases": [
+      {
+        "name": "Xanth",
+        "status": ""
+      }
+    ]
+  },
+  {
     "title": "Promare",
     "alt_title": "",
     "year": 2019,
@@ -49144,6 +49294,30 @@
       {
         "name": "LostYears (Dual Audio)",
         "status": ""
+      }
+    ]
+  },
+  {
+    "title": "The Rising of the Shield Hero Season 4",
+    "alt_title": "Tate no Yuusha no Nariagari Season 4",
+    "year": 2025,
+    "format": "TV",
+    "notes": "MaltyBestGirl is CR 8Mbps WEB-DL+Restyled CR timed and typeset\nAegishield is CR 8Mbps WEB-DL+Restyled CR with TS and songs adapted from Z-A\nThe JPN BD is chroma lowpassed and has ugly grain slapped on top that tints the image slightly blue, but it compressionmogs CR which needs mpv deband to survive, has an unwatchably bad opening, and is missing BD changes. The FRA BD doesn't fare much better with the same chroma lowpass, destructive deband, and worse compression",
+    "comparison": "https://slow.pics/c/PjKBfW1u",
+    "best_releases": [
+      {
+        "name": "JPN BD+MaltyBestGirl/Aegishield",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Aegishield (Dual Audio)",
+        "status": "incomplete"
+      },
+      {
+        "name": "MaltyBestGirl (Dual Audio)",
+        "status": "incomplete"
       }
     ]
   },
