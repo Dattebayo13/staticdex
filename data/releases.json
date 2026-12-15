@@ -20064,12 +20064,12 @@
     "alt_title": "Choujigen Game Neptune THE ANIMATION",
     "year": 2013,
     "format": "TV",
-    "notes": "YURI is Yousei-raws+Commie and Yuki (modified loligeddon (modified commie))\nThe JPN BD is significantly blurred for the OP but much better than other sources for the rest",
-    "comparison": "https://slow.pics/c/2AGsMzp7\nhttps://www.diffchecker.com/8Gvx4Dia/\nhttps://www.diffchecker.com/XFamugpm/",
+    "notes": "GetItTwisted is JPN BD Remux+Restyled Commie with missing glyph fixed, and PGS. USA BD was spliced in for OP1\nYURI is Yousei-raws+Commie and Yuki (modified loligeddon (modified commie))\nThe JPN BD is significantly blurred for the OP but much better than other sources for the rest",
+    "comparison": "https://slow.pics/c/2AGsMzp7\nhttps://slow.pics/c/Lyp6l2U2\nhttps://www.diffchecker.com/8Gvx4Dia/\nhttps://www.diffchecker.com/XFamugpm/",
     "best_releases": [
       {
-        "name": "JPN BD+Commie",
-        "status": "unmuxed"
+        "name": "GetItTwisted (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -20084,12 +20084,12 @@
     "alt_title": "Choujigen Game Neptune THE ANIMATION: Yakusoku no Eien (True End)",
     "year": 2014,
     "format": "OVA",
-    "notes": "YURI is Yousei-raws+Commie and Yuki (modified loligeddon (modified commie))",
+    "notes": "GetItTwisted is JPN BD Remux+Restyled Commie and PGS\nYURI is Yousei-raws+Commie and Yuki (modified loligeddon (modified commie))",
     "comparison": "",
     "best_releases": [
       {
-        "name": "JPN BD+Commie",
-        "status": "unmuxed"
+        "name": "GetItTwisted (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -36173,7 +36173,7 @@
     "alt_title": "",
     "year": 2021,
     "format": "TV",
-    "notes": "-ZR- is JPN BD Remux+Almighty\nAlmighty is JPN BD Encode+CR with next episode titles adjusted to match BD order\nThe show was originally aired out of order, both of these releases use the chronological BD order. Use DVD order on media servers for correct metadata\nVCB-Studio would be a better alt",
+    "notes": "-ZR- is JPN BD Remux+Almighty (CR with next episode titles adjusted to match BD order)\nHeadpatter is VCB-Studio+Restyled and stock Almighty\nThe show was originally aired out of order, both of these releases use the chronological BD order. Use DVD order on media servers for correct metadata",
     "comparison": "https://slow.pics/c/evEpPnmY",
     "best_releases": [
       {
@@ -36183,7 +36183,7 @@
     ],
     "alt_releases": [
       {
-        "name": "Almighty",
+        "name": "Headpatter",
         "status": ""
       }
     ]
