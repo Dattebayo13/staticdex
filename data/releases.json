@@ -9047,12 +9047,12 @@
     "alt_title": "ChäoS;Child",
     "year": 2017,
     "format": "TV",
-    "notes": "kmplx is VCB-Studio+Funimation PGS, encode is sharpmaxxed\n*CR has since downgraded the subs for multiple episodes, get them from https://nyaa.si/view/1241673",
+    "notes": "Spartanoah is JPN BD Remux+Restyled CR with various typesetting and timing fixes, and PGS\nkmplx is VCB-Studio+Funimation PGS, encode is sharpmaxxed\njsum would be a better alt",
     "comparison": "https://slow.pics/c/06W9FrIl\nhttps://slow.pics/c/uuDFUxTn",
     "best_releases": [
       {
-        "name": "JPN BD+CR*",
-        "status": "unmuxed"
+        "name": "Spartanoah (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -18471,6 +18471,26 @@
     "alt_releases": []
   },
   {
+    "title": "Heartcatch Precure!",
+    "alt_title": "",
+    "year": 2010,
+    "format": "TV",
+    "notes": "Chi is LowPower-Raws+BSS-Commie. Missing fonts and subs aren't synced properly\nfujito10 is Chi with improved sync and minor edits but the subs and fonts are external",
+    "comparison": "https://slow.pics/c/nNFOeLhO\nhttps://www.diffchecker.com/JNvJis6Y/\nhttps://www.diffchecker.com/oJtflBHn/",
+    "best_releases": [
+      {
+        "name": "jsum+fujito10",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "Chi",
+        "status": "broken"
+      }
+    ]
+  },
+  {
     "title": "Heaven's Lost Property",
     "alt_title": "Sora no Otoshimono",
     "year": 2009,
@@ -25721,20 +25741,15 @@
     "alt_title": "Ginga Eiyuu Densetsu Gaiden: Senoku no Hoshi, Senoku no Hikari",
     "year": 1998,
     "format": "OVA",
-    "notes": "Yurasyk is JPN BD Encode+External Central Anime",
-    "comparison": "https://slow.pics/c/vspXN6Ds\nhttps://www.diffchecker.com/tSCD0LvJ/",
+    "notes": "Reisun is Yurasyk (E1-2, 5-24), dgwxx&reekilynn (E3-4)+Modified HIDI (edited, retimed, restyled, typeset) and Central Anime\ndgwxx&reekilynn is a lower quality encode that was used because Yurasyk has broken IVTC in E3-4 resulting in extreme stuttering",
+    "comparison": "https://slow.pics/c/eHcQ21O8\nhttps://slow.pics/c/vspXN6Ds\nhttps://pastebin.com/raw/BYbWzZ4K",
     "best_releases": [
       {
-        "name": "Yurasyk+HIDI",
-        "status": "unmuxed"
-      }
-    ],
-    "alt_releases": [
-      {
-        "name": "Yurasyk",
+        "name": "Reisun",
         "status": ""
       }
-    ]
+    ],
+    "alt_releases": []
   },
   {
     "title": "Legend of the Galactic Heroes: Die Neue These",
@@ -34330,20 +34345,15 @@
     "alt_title": "",
     "year": 2014,
     "format": "TV",
-    "notes": "Arjix is JPN BD Remux+Kametsu (Mashup of BlurayDesuYo and FFF)\nKH is sergey_krs+Kametsu and BlurayDesuYo",
-    "comparison": "https://slow.pics/c/V3oPKvXE",
+    "notes": "WOR is JPN BD Encode+Kametsu (Mashup of BlurayDesuYo and FFF)",
+    "comparison": "https://slow.pics/c/pl2eyDW2\nhttps://slow.pics/c/V3oPKvXE",
     "best_releases": [
       {
-        "name": "Arjix (Dual Audio)",
+        "name": "WOR (Dual Audio)",
         "status": ""
       }
     ],
-    "alt_releases": [
-      {
-        "name": "KH (Dual Audio)",
-        "status": ""
-      }
-    ]
+    "alt_releases": []
   },
   {
     "title": "Noragami Aragoto",
@@ -51231,6 +51241,21 @@
       },
       {
         "name": "SubsPlease",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Tomorrow's Joe",
+    "alt_title": "Ashita no Joe",
+    "year": 1970,
+    "format": "TV",
+    "notes": "Yabuki is JPN BD Encode+akeyl (Saizen-HnG). Subs are external for episodes 66, 67, 69, and 72 since Yabuki forgot to mux them\nUses HDTV audio for some episodes to revert censorship on the BD, see description for more info. There are reportedly still some instances of censorship that were missed such as the Mission Impossible theme in episode 37",
+    "comparison": "https://slow.pics/c/DBEdtcgi\nhttps://slow.pics/c/bKyWz4EQ",
+    "best_releases": [],
+    "alt_releases": [
+      {
+        "name": "Yabuki",
         "status": ""
       }
     ]
