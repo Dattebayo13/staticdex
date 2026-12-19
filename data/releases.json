@@ -38109,6 +38109,21 @@
     "alt_releases": []
   },
   {
+    "title": "Puss-in-Boots: Travels Around the World in 80 Days",
+    "alt_title": "Nagagutsu wo Haita Neko: 80 Nichikan Sekai Isshuu",
+    "year": 1976,
+    "format": "MOVIE",
+    "notes": "hydes-ProjectPuss is USA BD Remux+OCR'd PGS styled, retimed, with some errors and missing lines fixed\nUses laserdisc audio, see the original description for detailed notes",
+    "comparison": "https://slow.pics/c/j3DJKK20",
+    "best_releases": [
+      {
+        "name": "hydes-ProjectPuss (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
     "title": "Qualidea Code",
     "alt_title": "",
     "year": 2016,
@@ -42282,6 +42297,26 @@
     "alt_releases": []
   },
   {
+    "title": "SHOSHIMIN: How to become Ordinary Season 2",
+    "alt_title": "Shoushimin Series 2nd Season",
+    "year": 2025,
+    "format": "TV",
+    "notes": "YURASUKA is JPN BD Encode+Restyled CR. Has various issues with the subs (outdated, no layoutres, bad restyle, missing fonts, subs moved out of letterboxing which causes overlap with on screen text/typesetting)\n*There's been some fixes in episodes 2, 3, 5, and 8 so latest CR is needed for those, but episodes 1 and 12 were downgraded to CCC (and have no changes anyway) so use Erai-raws for those",
+    "comparison": "https://slow.pics/c/QgPuEL7W\nhttps://slow.pics/c/6Ujy8Aeq",
+    "best_releases": [
+      {
+        "name": "YURASUKA+CR*",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "YURASUKA",
+        "status": "broken"
+      }
+    ]
+  },
+  {
     "title": "Show By Rock!!",
     "alt_title": "SHOW BY ROCK!!",
     "year": 2015,
@@ -43012,11 +43047,11 @@
     "alt_title": "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
     "year": 2025,
     "format": "TV",
-    "notes": "WAP is JPN BD Remux with web audio+FLE\nFLE is CR WEB-DL+Restyled CR with Tenrai-Sensei KFX\nAs with Season 1, The JPN BD has massively better video quality but uses Japanese names in the signs and audio. WAP avoids the latter by using AMZN audio which has the original Korean names, but the signs will still be wrong.\nH-Enc would be a better alt",
-    "comparison": "https://slow.pics/c/XHwHxzui",
+    "notes": "FLE is JPN & USA BD Encode+Revised version of their web subs\nFLE is also CR WEB-DL+Restyled CR with Tenrai-Sensei KFX\nAs with Season 1 the JPN BD uses Japanese names in the signs and audio, FLE splices video and uses audio from the USA BD to restore the original Korean names",
+    "comparison": "https://slow.pics/c/SVYIIa1g\nhttps://slow.pics/c/LewozHWd",
     "best_releases": [
       {
-        "name": "WAP (Dual Audio)",
+        "name": "FLE (Dual Audio)",
         "status": ""
       }
     ],
@@ -46369,12 +46404,12 @@
     "alt_title": "Gakusen Toshi Asterisk",
     "year": 2015,
     "format": "TV",
-    "notes": "RASETSU is Beatrice-Raws+FFF and PGS\nStore needs MPV Deband, otherwise watch the encode",
+    "notes": "Cryooon is JPN/USA BD Remux+RASETSU, CR, and PGS\nRASETSU is Beatrice-Raws+FFF and PGS\nStore needs MPV Deband, otherwise watch the encode",
     "comparison": "https://slow.pics/c/UT179q21",
     "best_releases": [
       {
-        "name": "JPN BD+RASETSU",
-        "status": "unmuxed"
+        "name": "Cryooon (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -46389,12 +46424,12 @@
     "alt_title": "Gakusen Toshi Asterisk 2",
     "year": 2016,
     "format": "TV",
-    "notes": "Cryooon is USA BD Remux+RASETSU\nRASETSU is Amoeba+Heroine/Harunatsu and PGS\nRASETSU splices in the next episode previews at the end but Cryooon didn't account for this, so the preview subs/dub audio play for a second before abruptly cutting off\nStore needs MPV Deband, otherwise watch the encode\nBeatrice-Raws would be a better alt",
+    "notes": "Cryooon is JPN/USA BD Remux+RASETSU, CR, and PGS\nRASETSU is Amoeba+Heroine/Harunatsu and PGS\nStore needs MPV Deband, otherwise watch the encode\nBeatrice-Raws would be a better alt",
     "comparison": "https://slow.pics/c/uq96pN9A\nhttps://www.diffchecker.com/RFqL7hov/",
     "best_releases": [
       {
         "name": "Cryooon (Dual Audio)",
-        "status": "broken"
+        "status": ""
       }
     ],
     "alt_releases": [
@@ -50298,6 +50333,21 @@
     "best_releases": [
       {
         "name": "sgt (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": []
+  },
+  {
+    "title": "The Wonderful World of Puss 'n Boots",
+    "alt_title": "Nagagutsu wo Haita Neko",
+    "year": 1969,
+    "format": "MOVIE",
+    "notes": "hydes-ProjectPuss is USA BD Remux+OCR'd PGS styled, retimed, typeset, with some errors and missing lines fixed\nUses AMZN audio, see the original description for detailed notes",
+    "comparison": "https://slow.pics/c/JxuspG5W",
+    "best_releases": [
+      {
+        "name": "hydes-ProjectPuss (Dual Audio)",
         "status": ""
       }
     ],
