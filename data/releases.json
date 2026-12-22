@@ -22591,6 +22591,26 @@
     ]
   },
   {
+    "title": "JORAN THE PRINCESS OF SNOW AND BLOOD",
+    "alt_title": "Jouran: THE PRINCESS OF SNOW AND BLOOD",
+    "year": 2021,
+    "format": "ONA",
+    "notes": "NOGRP is LoliHouse+SubsPlease (Restyled CR)\njsum would be a better alt, IrizaRaws is much more transparent but also over double the size\n*E6-8 got downgraded to CCC so use Erai, add layoutres, and make the following changes. Also the BD adds moon runes to certain scenes so you may need to adjust the positioning of subs and possibly even TL new dialogue\nE03 05:58 Look at it. These are the side eects of the things he's done to himself. -> Look at it. These are the side effects of the things he's done to himself.\nE04 02:20 Episode 4: Confidential Case File 099, Kuchinawa -> Episode 4: Confidential File 099, Kuchinawa\nE05 03:06 Episode 5: Confidential File 620: Divine Right -> Episode 5: Confidential File 620, Divine Right",
+    "comparison": "https://slow.pics/c/OClYofNV",
+    "best_releases": [
+      {
+        "name": "JPN BD+CR*",
+        "status": "unmuxed"
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "NOGRP",
+        "status": "not_nyaa"
+      }
+    ]
+  },
+  {
     "title": "Jormungand",
     "alt_title": "",
     "year": 2012,
@@ -34644,12 +34664,12 @@
     "alt_title": "",
     "year": 2016,
     "format": "TV",
-    "notes": "Chimera is Beatrice+WhyNot/HS",
+    "notes": "Spartanoah is JPN BD Remux+Chimera\nChimera is Beatrice-Raws+WhyNot (E1-2), Restyled CR (E3-12) with Chihiro OP/ED",
     "comparison": "https://slow.pics/c/SA1PXEPb",
     "best_releases": [
       {
-        "name": "JPN BD+Chimera",
-        "status": "unmuxed"
+        "name": "Spartanoah (Dual Audio)",
+        "status": ""
       }
     ],
     "alt_releases": [
