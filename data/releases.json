@@ -9063,6 +9063,26 @@
     ]
   },
   {
+    "title": "CHAOS;CHILD: Silent Sky",
+    "alt_title": "CHAOS;CHILD: SILENT SKY",
+    "year": 2017,
+    "format": "MOVIE",
+    "notes": "Spartanoah is JPN BD Remux+Restyled CR with various typesetting and timing fixes, and PGS\nkmplx is VCB-Studio+Funimation PGS, encode is sharpmaxxed\njsum would be a better alt",
+    "comparison": "",
+    "best_releases": [
+      {
+        "name": "Spartanoah (Dual Audio)",
+        "status": ""
+      }
+    ],
+    "alt_releases": [
+      {
+        "name": "kmplx (Dual Audio)",
+        "status": ""
+      }
+    ]
+  },
+  {
     "title": "Cinderella Nine",
     "alt_title": "Hachigatsu no Cinderella Nine",
     "year": 2019,
@@ -9933,8 +9953,8 @@
     "alt_title": "",
     "year": 1998,
     "format": "TV",
-    "notes": "JySzE is ITBD encode + options enjoyings",
-    "comparison": "https://slow.pics/c/T0P98x7y",
+    "notes": "JySzE is Dynit ITA BD Encode+Modified CBM (Retimed to both mixes, restyled, edited, improved TS, formatting improvements, fixed errors)\nHas the original stereo mixes and surround remixes for both Japanese and English tracks, see original description for detailed info\nThere aren't really any viable smaller options, Yurasyk muxed with JySzE audio and subs would be decent",
+    "comparison": "https://slow.pics/c/mzhAfRhM",
     "best_releases": [
       {
         "name": "JySzE (Dual Audio)",
