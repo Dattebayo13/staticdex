@@ -29947,7 +29947,7 @@
     "alt_title": "Kidou Senshi Gundam",
     "year": 1979,
     "format": "TV",
-    "notes": "hchcsen is JPN BD Remux+OCR'd R1 (Fixed up EG for 1-14, their own OCR for 15 onwards) \"Timing, styling and TS has been overhauled\". NCOP spliced in since it uses a superior scan.\nNOGRP is Kagura+hchcsen",
+    "notes": "hchcsen is JPN BD Remux+OCR'd R1 (Fixed up EG for 1-14, their own OCR for 15 onwards) \"Timing, styling and TS has been overhauled\". NCOP spliced in since it uses a superior scan.\nHeadpatter is Kagura+Restyled and stock hchcsen with title TS adjusted to fit the credited video",
     "comparison": "https://slow.pics/c/aOuvtHlJ\nhttps://www.diffchecker.com/iVo3aPMg/",
     "best_releases": [
       {
@@ -29957,7 +29957,7 @@
     ],
     "alt_releases": [
       {
-        "name": "NOGRP",
+        "name": "Headpatter (Dual Audio)",
         "status": ""
       }
     ]
